@@ -1,4 +1,4 @@
-# ***Template SKSE Project for Skyrim SE - CommonLibSSE-NG***
+# ***Auto Load Door Fade Fix***
 
 ## ***Runtime requirements***
 

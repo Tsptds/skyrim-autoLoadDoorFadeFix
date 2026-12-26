@@ -11,8 +11,6 @@ namespace this_plugin {
             GameEventHandler &operator=(GameEventHandler &&) = delete;
             void operator=(GameEventHandler &) = delete;
 
-            std::string_view plugin_name;
-
         public:
             [[nodiscard]] static GameEventHandler &getInstance() {
                 static GameEventHandler instance;

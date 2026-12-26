@@ -1,12 +1,10 @@
 #include "GameEventHandler.h"
 #include "Hooks.h"
-#include "ModSettings.h"
 
 namespace this_plugin {
-    void GameEventHandler::onLoad(std::string_view pluginName) {
+    void GameEventHandler::onLoad(std::string_view) {
         INFO("onLoad()");
         Hooks::install();
-        plugin_name = pluginName;
     }
 
     void GameEventHandler::onPostLoad() {
@@ -15,7 +13,6 @@ namespace this_plugin {
 
     void GameEventHandler::onPostPostLoad() {
         INFO("onPostPostLoad()");
-        ModSettings::ReadINI(plugin_name);
     }
 
     void GameEventHandler::onInputLoaded() {
@@ -24,6 +21,7 @@ namespace this_plugin {
 
     void GameEventHandler::onDataLoaded() {
         INFO("onDataLoaded()");
+        Hooks::registerEvents();
     }
 
     void GameEventHandler::onNewGame() {
