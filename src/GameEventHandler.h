@@ -18,14 +18,6 @@ namespace this_plugin {
             }
 
             void onLoad(std::string_view pluginName) override;
-            void onPostLoad() override;
-            void onPostPostLoad() override;
-            void onInputLoaded() override;
             void onDataLoaded() override;
-            void onNewGame() override;
-            void onPreLoadGame() override;
-            void onPostLoadGame() override;
-            void onSaveGame() override;
-            void onDeleteGame() override;
     };
 }
